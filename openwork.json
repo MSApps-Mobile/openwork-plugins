@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "openwork-plugins",
+    "createdAt": 1775948400,
+    "preset": "starter"
+  },
+  "authorizedRoots": []
+}

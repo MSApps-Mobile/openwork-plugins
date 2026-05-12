@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+.DS_Store
+
+# Skill-local state/secrets
+skills/*/.skill.config
